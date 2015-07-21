@@ -1,0 +1,55 @@
+Patadata songs are formatted with a slightly customized ChordPro syntax (mainly from the fork of the original Chord software: [Chordii](http://www.vromans.org/johan/projects/Chordii/chordpro/)).
+
+A song is composed of multiple "blocks":
+* one `header_block`
+* followed by zero or more `song_block`
+
+# Header block
+
+The `header_block` is composed of multiple properties, written using the following format: `{property_name: value}`.
+The properties might be separated by one or more newlines.
+
+Each property must be used at most once. Only title and artist are mandatory.
+
+* **`title`**: title of the song *(mandatory)*
+* **`album`**: album of the song
+* **`artist`**: artist of the song *(mandatory)*
+* **`url`**: url of the song or artist page
+* **`original`**: title of the original song, this song is based on
+* **`cover`**: name (without extension) of an image file representing the album
+* **`lang`**: language of the song (english, french...)
+* **`columns`**: number of columns used to display this song on A4 Portrait page
+* **`capo`**: fret where the capo is required
+* **`meter`**: Time signature of the song (3/4, 12/8...)
+
+**Chord definition**
+
+It's possible to define some chords before starting a song (preferably uncommon or customized chords)
+```
+{define: <chord_name> base-fret <base> frets <Low-E><A><D><G><B><E> fingers <Low-E><A><D><G><B><E>}
+```
+* chord_name: Name of the chord without any space. Flatted chords use `b`. Sharped chords use `#`. 
+* base-fret: (optional) indicates a barre on fret \<base\>
+* frets: 0-9 or X if string should not be played
+* fingers: (optional) 1-4 or X if string is not played
+
+Examples:
+```
+{define: F base-fret 1 frets 022100 fingers 1342111}
+{define: F base-fret 1 frets 022100}
+{define: Am frets 002210}
+{define: G frets 002210}
+{define: D frets XX0232}
+```
+You may also define ukulele tabs (with 4 strings).
+
+# Song block
+*To write*
+## Verse
+## Chorus
+## Bridge
+## Tab
+## Guitar comment
+
+# Comment
+Lines starting with `#` as first character (or preceded only by spaces) are ignored.
