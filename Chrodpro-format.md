@@ -52,4 +52,4 @@ You may also define ukulele tabs (with 4 strings).
 ## Guitar comment
 
 # Comment
-Lines starting with `#` as first character (or preceded only by spaces) are ignored.
+Lines starting with `#` as very first character (not preceded by spaces) are ignored.
