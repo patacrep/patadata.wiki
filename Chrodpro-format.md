@@ -26,7 +26,7 @@ Each property must be used at most once. Only title and artist are mandatory.
 
 It's possible to define some chords before starting a song (preferably uncommon or customized chords)
 ```
-{define: <chord_name> base-fret <base> frets <Low-E><A><D><G><B><E> fingers <Low-E><A><D><G><B><E>}
+{define: <chord_name> base-fret <base> frets <Low-E> <A> <D> <G> <B> <E> fingers <Low-E> <A> <D> <G> <B> <E>}
 ```
 * chord_name: Name of the chord without any space. Flatted chords use `b`. Sharped chords use `#`. 
 * base-fret: (optional) indicates a barre on fret \<base\>
@@ -35,11 +35,11 @@ It's possible to define some chords before starting a song (preferably uncommon 
 
 Examples:
 ```
-{define: F base-fret 1 frets 022100 fingers 1342111}
-{define: F base-fret 1 frets 022100}
-{define: Am frets 002210}
-{define: G frets 002210}
-{define: D frets XX0232}
+{define: F base-fret 1 frets 0 2 2 1 0 0 fingers 1 3 4 2 1 1 1}
+{define: F base-fret 1 frets 0 2 2 1 0 0}
+{define: Am frets 0 0 2 2 1 0}
+{define: G frets 0 0 2 2 1 0}
+{define: D frets X X 0 2 3 2}
 ```
 You may also define ukulele tabs (with 4 strings).
 
