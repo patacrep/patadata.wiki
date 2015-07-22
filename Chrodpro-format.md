@@ -1,3 +1,5 @@
+*see https://github.com/patacrep/patacrep/wiki/chordpro*
+
 Patadata songs are formatted with a slightly customized ChordPro syntax (mainly from the fork of the original Chord software: [Chordii](http://www.vromans.org/johan/projects/Chordii/chordpro/)).
 
 A song is composed of multiple "blocks":
