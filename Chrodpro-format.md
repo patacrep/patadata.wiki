@@ -27,6 +27,7 @@ One title and one artist are mandatory.
 * **`meter`**: Time signature of the song (3/4, 12/8...)
 * **`key`**: Key of the song (Format: `[A-G][b#]?[m]?`, example: `A`, `Gbm`)
 * **`tag`**: Tag of the song (may also be separated by commas)
+* **`copyright `**: Copyright holder of the song
 
 **Chord definition**
 
