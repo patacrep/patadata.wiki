@@ -20,7 +20,7 @@ One title and one artist are mandatory.
 * **`album`**, **`a`**: album of the song
 * **`url`**: url of the song or artist page
 * **`original`**: title of the original song, this song is based on
-* **`cover`**: name (without extension) of an image file representing the album
+* **`cover`**: name (without extension) of an image file representing the album (located in the same folder - .png or .jpg)
 * **`lang`**: main language of the song (english, french...)
 * **`columns`**: number of columns used to display this song on A4 Portrait page
 * **`capo`**: fret where the capo is required
