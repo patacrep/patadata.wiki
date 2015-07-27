@@ -11,21 +11,22 @@ A song is composed of multiple "blocks":
 The `header_block` is composed of multiple properties, written using the following format: `{property_name: value}`.
 The properties might be separated by one or more newlines.
 
-Except title and artist, each property must be used at most once.
+Except title, artist and tag, each property must be used at most once.
 
 One title and one artist are mandatory.
 
 * **`title`**, **`t`**: title of the song *(mandatory)*
 * **`artist`**, **`by`**: artist of the song *(mandatory)* (multiple artists can be separated by commas)
-* **`album`**: album of the song
+* **`album`**, **`a`**: album of the song
 * **`url`**: url of the song or artist page
 * **`original`**: title of the original song, this song is based on
 * **`cover`**: name (without extension) of an image file representing the album
-* **`lang`**: language of the song (english, french...)
+* **`lang`**: main language of the song (english, french...)
 * **`columns`**: number of columns used to display this song on A4 Portrait page
 * **`capo`**: fret where the capo is required
 * **`meter`**: Time signature of the song (3/4, 12/8...)
 * **`key`**: Key of the song (Format: `[A-G][b#]?[m]?`, example: `A`, `Gbm`)
+* **`tag`**: Tag of the song (may also be separated by commas)
 
 **Chord definition**
 
