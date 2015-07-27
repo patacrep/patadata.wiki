@@ -25,6 +25,7 @@ One title and one artist are mandatory.
 * **`columns`**: number of columns used to display this song on A4 Portrait page
 * **`capo`**: fret where the capo is required
 * **`meter`**: Time signature of the song (3/4, 12/8...)
+* **`key`**: Key of the song (Format: `[A-G][b#]?[m]?`, example: `A`, `Gbm`)
 
 **Chord definition**
 
