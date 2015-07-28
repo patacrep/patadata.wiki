@@ -28,6 +28,7 @@ One title and one artist are mandatory.
 * **`key`**: Key of the song (Format: `[A-G][b#]?[m]?`, example: `A`, `Gbm`)
 * **`tag`**: Tag of the song (may also be separated by commas)
 * **`copyright `**: Copyright holder of the song
+* **`meta `**: *(advanced)* Use a custom key of the Songs package `{meta:key:Value}`
 
 **Chord definition**
 
