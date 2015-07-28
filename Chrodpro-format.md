@@ -8,7 +8,7 @@ A song is composed of multiple "blocks":
 
 # Header block
 
-The `header_block` is composed of multiple properties, written using the following format: `{property_name: value}`.
+The `header_block` is composed of multiple properties (also named "directives"), written using the following format: `{property_name: value}`.
 The properties might be separated by one or more newlines.
 
 Except title, artist and tag, each property must be used at most once.
