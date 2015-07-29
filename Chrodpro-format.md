@@ -11,9 +11,9 @@ A song is composed of multiple "blocks":
 The `header_block` is composed of multiple properties (also named "directives"), written using the following format: `{property_name: value}`.
 The properties might be separated by one or more newlines.
 
-Except title, artist and tag, each property must be used at most once.
+Except *title*, *artist* and *tag*, each property must be used **at most once**.
 
-One title and one artist are mandatory.
+One *title* and one *artist* are mandatory.
 
 * **`title`**, **`t`**: title of the song *(mandatory)*
 * **`artist`**, **`by`**: artist of the song *(mandatory)* (multiple artists can be separated by commas)
