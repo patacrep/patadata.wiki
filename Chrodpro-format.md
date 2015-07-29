@@ -15,7 +15,7 @@ Except *title*, *artist* and *tag*, each property must be used **at most once**.
 
 One *title* and one *artist* are mandatory.
 
-* **`title`**, **`t`**: title of the song *(mandatory)* (`subtitle` and `st` are also considered "normal titles")
+* **`title`**, **`t`**: title of the song *(mandatory)* (`subtitle` and `st` are also considered as "normal titles")
 * **`artist`**, **`by`**: artist of the song *(mandatory)* (multiple artists can be separated by commas)
 * **`album`**, **`a`**: album of the song
 * **`url`**: url of the song or artist page
