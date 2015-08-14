@@ -46,7 +46,6 @@ Examples:
 {define: F base-fret 1 frets 0 2 2 1 0 0 fingers 1 3 4 2 1 1}
 {define: F base-fret 1 frets 0 2 2 1 0 0}
 {define: Am frets 0 0 2 2 1 0}
-{define: G frets 0 0 2 2 1 0}
 {define: D frets X X 0 2 3 2}
 ```
 You may also define ukulele tabs (with 4 strings).
