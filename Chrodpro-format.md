@@ -2,13 +2,15 @@
 
 Patadata songs are formatted with a slightly customized ChordPro syntax (mainly from the fork of the original Chord software: [Chordii](http://www.vromans.org/johan/projects/Chordii/chordpro/)).
 
-A song is composed of multiple "blocks":
-* one `header_block`
-* followed by zero or more `song_block`
+A song is composed of multiple parts :
+* one header (containing meta-information about the song);
+* the song itself.
 
-# Header block
+Note that we human separate these parts, but they can be mixed in the file. I do not know why you would do this, but defining the title between the chorus and the third verse is perfectly allowed.
 
-The `header_block` is composed of multiple properties (also named "directives"), written using the following format: `{property_name: value}`.
+# Header
+
+The header` is composed of multiple properties (also named "directives"), written using the following format: `{property_name: value}`.
 The properties might be separated by one or more newlines.
 
 Except *title*, *artist* and *tag*, each property must be used **at most once**.
@@ -50,7 +52,7 @@ Examples:
 ```
 You may also define ukulele tabs (with 4 strings).
 
-# Song block
+# Song
 *To write*
 ## Verse
 ## Chorus
