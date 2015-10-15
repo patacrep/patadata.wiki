@@ -47,8 +47,8 @@ La liste des sections et options est la suivante.
     * author: STRING
     * subtitle: STRING
     * version: STRING
-    * web: STRING
-    * mail: STRING
+    * url: STRING
+    * email: STRING
     * picture: STRING
     * picturecopyright: STRING
     * footer: STRING
