@@ -28,7 +28,7 @@ La liste des sections et options est la suivante.
     * repeatchords: BOOLEAN
     * lilypond: BOOLEAN
     * pictures: BOOLEAN
-    * instrumens:t LISTE[guitar, ukulele]
+    * instruments: LISTE[guitar, ukulele]
     * chords: BOOLEAN (anciennement `booktype=chorded` ou `booktype=lyrics`)
 * authors : Comment sont analysés les auteurs
     * separators: LISTE
