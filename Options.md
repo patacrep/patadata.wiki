@@ -39,7 +39,7 @@ La liste des sections et options est la suivante.
 * latex : Des choses spécifiques au LaTeX
     * classoptions: STRING
 * color : Des couleurs
-    * songmunber
+    * songnumber
     * notebg
     * indexbg
 * titlepage : Configuration de la page de garde
